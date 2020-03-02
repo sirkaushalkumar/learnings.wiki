@@ -1,2 +1,1 @@
-Created with ❤️ by :octocat:`Kaushal Kumar`
-
+Created with ❤️ by :octocat:`Kaushal Kumar`:tm:
