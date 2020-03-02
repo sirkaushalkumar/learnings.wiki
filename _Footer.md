@@ -1,1 +1,1 @@
-Created with ❤️ by :octocat:`Kaushal Kumar`
+`Created with` :heart: `by` :octocat:`Kaushal Kumar`
