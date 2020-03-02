@@ -1,5 +1,4 @@
 # AWS Certified Solutions Architect Associate (CSAA) Preparation Notes
----
 
 ## Introduction to Cloud Computing  and AWS Global Infrastructure
 Data Center is a physical location where we server hosting. A customer can have one or more data centres. It equips secutity, cooling etc.
@@ -55,3 +54,15 @@ Cloud Computing , often referred to as simply _the cloud_, is the delivery of on
     - Automation
 - Cons
     - Lack of Visibility (where is your Data)
+
+### Global IaaS Leaders:
+-  Amazon Web Services  (AWS)
+- Microsoft Azure 
+- IBM 
+- Google
+
+### Why become AWS Certified ?
+- AWS Certificates are becomin more in demand day by day
+- Salary surveys shows that AWS Certified Solutions Architect - Associate slaries average at 120K+
+- AWS is growing massively , and is leading the public cloud space which created higher demand for CSA-A's
+- The Architect role itself gives you the opportunity to be creative, and the exposure to consulting and pre-sales roles.
